@@ -1,0 +1,10 @@
+import {
+  "moonbitlang/core/json" @json,
+}
+
+options(
+  targets: {
+    "node_server.mbt": ["js"],
+    "browser_client.mbt": ["js"],
+  },
+)

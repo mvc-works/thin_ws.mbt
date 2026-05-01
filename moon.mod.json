@@ -1,0 +1,10 @@
+{
+  "name": "tiye/thin_ws",
+  "version": "0.1.0",
+  "readme": "README.md",
+  "repository": "https://github.com/Cumulo/thin_ws.mbt/",
+  "license": "Apache-2.0",
+  "keywords": ["websocket", "ffi", "node", "browser"],
+  "description": "Thin WebSocket FFI for MoonBit — Node.js server + browser client with typed JSON messaging",
+  "preferred-target": "js"
+}
